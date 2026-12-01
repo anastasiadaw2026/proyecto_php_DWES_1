@@ -1,5 +1,6 @@
 <?php include 'banner.php'; ?>
 <?php include 'menu.php'; ?>
+<?php include "ficheros/prueba.php" ?>
 
 <?php 
     // inicializar muy bien / y precio en enteros7
@@ -8,13 +9,14 @@
     $precio = 0;
     $imagen = '';
     $ofertas = '';
-    $carta = [
-        ["Nigiri", "Salmón", 1.95, "./img/nigiri_salmon.png"], // lo de la ruta de la imagen después será un problemita porque obviemenet en el fichero no viene así
-        ["Nigiri", "Salmón flambeado", 1.95, "./img/nigiri_salmon_flambeado.png"],
-        ["Nigiri", "Atún", 2.25, "./img/nigiri_atun.png"],
-        ["Nigiri", "Atún rojo flambeado", 2.35, "./img/nigiri_atun_rojo_flambeado.png"],
-        ["Nigiri", "Langostino", 1.85, "nigiri_ebi.png", "gluten, soja, moluscos"]
-    ]
+    // $carta = [
+    //     ["Nigiri", "Salmón", 1.95, "./img/nigiri_salmon.png"], // lo de la ruta de la imagen después será un problemita porque obviemenet en el fichero no viene así
+    //     ["Nigiri", "Salmón flambeado", 1.95, "./img/nigiri_salmon_flambeado.png"],
+    //     ["Nigiri", "Atún", 2.25, "./img/nigiri_atun.png"],
+    //     ["Nigiri", "Atún rojo flambeado", 2.35, "./img/nigiri_atun_rojo_flambeado.png"],
+    //     ["Nigiri", "Langostino", 1.85, "nigiri_ebi.png", "gluten, soja, moluscos"]
+    // ]
+    $carta = getData("ficheros/menu.csv");
 ?>
 
 <main>
@@ -43,7 +45,7 @@
             <!-- son más campos que aparecen el csv -->
             <td><?php echo $nombre_1." de ".$nombre_2; ?></td>
             <td><?php echo $precio; ?></td>
-            <td><img src= "<?php echo $imagen; ?>" /></td>
+            <td><img src= "img/<?php echo $imagen; ?>" /></td>
             <td><?= $alergenos ?></td>
             <td><input type="number" min="0" step="1" value="0"/></td>
             <td><?= ($precio * 100 * $cantida) / 100 ?></td>

@@ -1,11 +1,26 @@
-<?php include 'banner.php'; ?>
-<?php include 'menu.php'; ?>
-<?php 
-    // esto va a cambiar dependeidno si sesion del usuario esta seteado o no;
-    $mensaje_bienvenida = "Bienvenido. Por favor, inicia sesión o crea una cuenta.";
-?>
-<main>
+<?php
+include "controlador/Controller.php";
 
-    <p><?= $mensaje_bienvenida ?></p>
-</main>
-<?php include 'footer.php'; ?>
+//$action = $_GET['action'] ?? 'main';
+if (!isset($_GET['action'])) {
+	$action = "main";
+} else if (empty($_GET['action'])) {
+	$action = "showActionNotDefinedError";
+} else {
+	$action = $_GET['action'];
+}
+
+$controller = new Controller();
+if(method_exists($controller, $action)) {
+
+    $reflection = new ReflectionMethod($controller, $action);
+    if (!$reflection->isPublic()) {
+	    $controller->showMethodError($action);
+    } else {
+        //middleware
+	    $controller->$action();
+    }
+} else {
+	$controller->showMethodError($action);
+}
+?>
