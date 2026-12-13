@@ -1,0 +1,72 @@
+[
+    {
+        "username": "admin",
+        "password": "admin123",
+        "nombre": "XIAO CHI",
+        "pais": "JP",
+        "telefono": "912345678",
+        "correo": "admin@sushi.com",
+        "avatar": "admin_1797187874.png",
+        "rol": "administrador"
+    },
+    {
+        "username": "Sirioja",
+        "password": "amoMoverPalets",
+        "nombre": "Sergio Villanueva Ramos",
+        "pais": "ES",
+        "telefono": "612345678",
+        "correo": "sergio.@gmail.com",
+        "avatar": "avatar4.jpg",
+        "rol": "cliente"
+    },
+    {
+        "username": "Nastya",
+        "password": "quieroCafe",
+        "nombre": "Anastasia Hristea",
+        "pais": "MD",
+        "telefono": "655443322",
+        "correo": "nastya06@mail.it",
+        "avatar": "avatar1.jpg",
+        "rol": "cliente"
+    },
+    {
+        "username": "La Señora",
+        "password": "laMasHumildePeroLaMejor",
+        "nombre": "Amalia Rumana",
+        "pais": "ROM",
+        "telefono": "799887766",
+        "correo": "amalia.rumanianTeam@mail.pt",
+        "avatar": "avatar4.svg",
+        "rol": "cliente"
+    },
+    {
+        "username": "Nombela",
+        "password": "meGustaComer",
+        "nombre": "Adrian Nombela Nombela",
+        "pais": "IE",
+        "telefono": "666999666",
+        "correo": "nombelaNombeloso@gmail.com",
+        "avatar": "default.svg",
+        "rol": "cliente"
+    },
+    {
+        "username": "Alberto",
+        "password": "seAcaboLaDiversion(quiero_100_picks)",
+        "nombre": "Alberto Malo",
+        "pais": "DE",
+        "telefono": "777777777",
+        "correo": "albertoelmejor@gmail.com",
+        "avatar": "Alberto_1797187824.png",
+        "rol": "cliente"
+    },
+    {
+        "username": "Ksenia",
+        "password": "fulanito",
+        "nombre": "Ksenia Hristea",
+        "pais": "MD",
+        "telefono": "673333999",
+        "correo": "ksenia@gmail.com",
+        "avatar": "avatar2.svg",
+        "rol": "cliente"
+    }
+]

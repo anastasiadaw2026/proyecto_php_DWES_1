@@ -1,0 +1,48 @@
+/* Estilos propios (lo demás lo pone Bootstrap) */
+body {
+    background-color: #fff8f0;
+}
+
+.banner {
+    background-color: #b71c1c;
+    color: #ffffff;
+}
+
+.avatar-mini {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #ffffff;
+}
+
+.avatar-opcion {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.img-estilo {
+    width: 90px;
+    height: 64px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.img-plato {
+    height: 110px;
+    object-fit: contain;
+}
+
+.img-alergeno {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
+.ticket {
+    font-family: monospace;
+    text-align: right;
+    white-space: nowrap;
+}
